@@ -1,5 +1,7 @@
 # AI Dev Env
 
+[Docker to Singularity build script](build_singularity_from_docker.sh)
+
 ## Description
 
 This project uses Docker and Singularity to create and manage containerized environments for AI development. The
